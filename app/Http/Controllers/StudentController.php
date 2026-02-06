@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Http\Controllers;
+    namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 
@@ -34,5 +34,9 @@ class StudentController extends Controller
     public function destroy($id)
     {
         return "Student with ID {$id} deleted.";
+    }
+    public function byStrand($strand)
+    {
+        return view('students.strand', compact('strand'));
     }
 }
